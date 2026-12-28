@@ -4,8 +4,8 @@
   "workspaces": {
     "": {
       "devDependencies": {
-        "@j178/prek": "^0.6.1",
-        "@types/bun": "^1.4.5",
+        "@j178/prek": "^0.6.2",
+        "@types/bun": "^1.5.0",
         "@types/node": "^26.6.12",
         "@vitejs/plugin-vue": "^6.1.2",
         "@vue/test-utils": "^2.6.0",
@@ -14,7 +14,7 @@
         "typescript": "^6.0.3",
         "vitepress": "^1.6.4",
         "vitest": "^5.1.2",
-        "vue-tsc": "^3.4.3",
+        "vue-tsc": "^3.4.4",
         "yaml": "^2.9.1",
       },
     },
@@ -23,7 +23,7 @@
     "@j178/prek",
   ],
   "overrides": {
-    "axios": "^1.22.0",
+    "axios": "^1.23.0",
     "brace-expansion": "^2.1.8",
     "esbuild": "^0.25.12",
     "form-data": "^4.0.7",
