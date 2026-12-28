@@ -60,7 +60,7 @@ entry = "oxlint"
 args = ["--tsconfig=tsconfig.json"]
 # Same version as package.json, so the hook and `bun run lint` agree
 # (scripts/__tests__/version-pins.test.ts fails when they differ).
-additional_dependencies = ["oxlint@1.98.0"]
+additional_dependencies = ["oxlint@1.99.0"]
 types_or = ["ts", "vue"]
 pass_filenames = true
 
