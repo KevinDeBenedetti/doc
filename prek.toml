@@ -69,7 +69,7 @@ pass_filenames = true
 repo = "https://github.com/KevinDeBenedetti/github-workflows"
 # Same release as the workflows pinned in .github/workflows/ci-cd.yml.
 # renovate: datasource=github-tags depName=KevinDeBenedetti/github-workflows versioning=semver
-rev = "v0.61.1"
+rev = "v0.63.0"
 hooks = [
   { id = "check-docs-links" },
   { id = "check-vitepress-md" },

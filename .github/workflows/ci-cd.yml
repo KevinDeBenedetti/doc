@@ -25,7 +25,7 @@ jobs:
   # ── Workflow validation ────────────────────────────────────────────────────
   shell:
     name: Workflow CI
-    uses: KevinDeBenedetti/github-workflows/.github/workflows/ci-shell.yml@82f3cdfdb89a276f2a9ccbf446cf1e8fdd13da25 # v0.61.1
+    uses: KevinDeBenedetti/github-workflows/.github/workflows/ci-shell.yml@16a5d2d6a6677645db358ee81b5507e7e3027435 # v0.63.0
     with:
       run-shellcheck: false
       run-actionlint: true
@@ -38,14 +38,14 @@ jobs:
   # the docs link / Vue interpolation checks.
   prek:
     name: prek
-    uses: KevinDeBenedetti/github-workflows/.github/workflows/ci-prek.yml@82f3cdfdb89a276f2a9ccbf446cf1e8fdd13da25 # v0.61.1
+    uses: KevinDeBenedetti/github-workflows/.github/workflows/ci-prek.yml@16a5d2d6a6677645db358ee81b5507e7e3027435 # v0.63.0
     permissions:
       contents: read
 
   # ── TypeScript lint + typecheck + test + build ─────────────────────────────
   node:
     name: Node CI
-    uses: KevinDeBenedetti/github-workflows/.github/workflows/ci-node.yml@82f3cdfdb89a276f2a9ccbf446cf1e8fdd13da25 # v0.61.1
+    uses: KevinDeBenedetti/github-workflows/.github/workflows/ci-node.yml@16a5d2d6a6677645db358ee81b5507e7e3027435 # v0.63.0
     with:
       node-version: '22'
       run-lint: true
@@ -59,7 +59,7 @@ jobs:
   security:
     name: Security
     if: github.event_name == 'pull_request'
-    uses: KevinDeBenedetti/github-workflows/.github/workflows/security.yml@82f3cdfdb89a276f2a9ccbf446cf1e8fdd13da25 # v0.61.1
+    uses: KevinDeBenedetti/github-workflows/.github/workflows/security.yml@16a5d2d6a6677645db358ee81b5507e7e3027435 # v0.63.0
     with:
       run-osv-scan: true
       run-secret-scan: true
@@ -88,7 +88,7 @@ jobs:
           persist-credentials: false
 
       - name: Setup Node.js
-        uses: KevinDeBenedetti/github-workflows/.github/actions/setup-node@82f3cdfdb89a276f2a9ccbf446cf1e8fdd13da25 # v0.61.1
+        uses: KevinDeBenedetti/github-workflows/.github/actions/setup-node@16a5d2d6a6677645db358ee81b5507e7e3027435 # v0.63.0
         with:
           node-version: '26'
 
@@ -137,7 +137,7 @@ jobs:
     name: Release
     needs: [shell, prek, node]
     if: github.event_name == 'push' && github.ref == 'refs/heads/main'
-    uses: KevinDeBenedetti/github-workflows/.github/workflows/release.yml@82f3cdfdb89a276f2a9ccbf446cf1e8fdd13da25 # v0.61.1
+    uses: KevinDeBenedetti/github-workflows/.github/workflows/release.yml@16a5d2d6a6677645db358ee81b5507e7e3027435 # v0.63.0
     permissions:
       contents: write
       issues: write
